@@ -21,7 +21,7 @@
 
 앱 실행 시 아래와 같은 정보가 표시됩니다:
 
-![](`images/blackhawkdown.jpg`)
+![]('images/blackhawkdown.jpg')
 2. 게임 제목 및 출시 정보
 3. 본문에는 게임의 역사적 배경과 특징을 설명
 
